@@ -2,4 +2,6 @@ Welcome to the LayLeadership wiki!
 
 * Vocab
 
-  - ActivityEngagement
+  - ActivityEngagement :: engagement in an activity
+  - AWS :: Amazon Web Services
+  - RDS :: AWS Relational Database Service
