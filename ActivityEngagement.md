@@ -1,0 +1,1 @@
+An engagement in some sort of Activity.  This is historical, so it has at least a start date, if not an end date.
