@@ -5,3 +5,4 @@ Welcome to the LayLeadership wiki!
   - ActivityEngagement :: An engagement in some sort of Activity. This is historical, so it has at least a start date, if not an end date.
   - AWS :: Amazon Web Services
   - RDS :: AWS Relational Database Service
+  - AWS Lambda :: A way of putting functionality (not data) into AWS.  Basically, a tiny little service.
